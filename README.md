@@ -1,44 +1,37 @@
 # Datheon AI Automation & Agent Building
 
-This repository contains my projects completed during the Datheon AI Automation & Agent Building internship.
+This repository contains projects completed during the **Datheon AI Automation & Agent Building** internship. Each task folder includes its exported Make.com workflow JSON, documentation, and screenshots.
 
-## Task 1: AI-Powered Lead Routing Automation
+## Projects
 
-### Project Overview
+### Task 1: AI-Powered Lead Routing Automation
+Automates lead intake, AI-based qualification, lead storage, and team notification.
 
-This project automates the process of receiving, qualifying, and managing business leads using AI and automation tools.
+- **Tools:** Make.com, Google Gemini, Google Sheets, Slack
+- **Workflow:** Webhook → Gemini AI → Google Sheets → Slack
+- **Documentation:** [Task 1 README](Task-1-Lead-Routing/README.md)
+- **Blueprint:** [Task 1 scenario-blueprint.json](Task-1-Lead-Routing/scenario-blueprint.json)
 
-### Tools Used
-
-- **Make.com:** Connects and manages the automation workflow.
-- **Google Gemini:** Analyzes and qualifies incoming leads.
-- **Google Sheets:** Stores lead information and qualification results.
-- **Slack:** Sends notifications about new leads.
-
-### How It Works
-
-1. A webhook receives lead information.
-2. Google Gemini analyzes the lead based on the available information.
-3. The lead information and analysis are saved in Google Sheets.
-4. A notification is sent to Slack.
-
-### Workflow
-
-Webhook → Gemini AI → Google Sheets → Slack
-
-### Workflow Screenshot
-
-![Datheon Task 1 - Gemini Lead Qualification Workflow](images/task-1-workflow.png)
+![Datheon Task 1 - Gemini Lead Qualification Workflow](Task-1-Lead-Routing/images/task-1-workflow.png)
 
 Watch the workflow demonstration: [LinkedIn – Task 1 Demo](https://lnkd.in/p/dbQQdWFR)
 
-### Testing
+### Task 2: Customer Support Email Triage
+Automates Gmail support triage by classifying emails with Gemini, grounding replies with a Google Sheets FAQ knowledge base, creating Gmail drafts for review, and applying category labels.
 
-The workflow was tested using Hoppscotch by sending sample lead information through HTTP POST requests.
+- **Tools:** Make.com, Gmail, Google Sheets, Google Gemini
+- **Workflow:** Gmail (Watch new emails) → Google Sheets (Read FAQs) → Aggregator → Gemini (Classify + draft reply) → Gmail (Create draft) → Gmail label routing
+- **Documentation:** [Task 2 README](Task-2-Customer-Support-Email-Triage/README.md)
+- **Blueprint:** [Task 2 scenario-blueprint.json](Task-2-Customer-Support-Email-Triage/scenario-blueprint.json)
 
-### Project File
+![Task 2 - Customer Support Email Triage Workflow](Task-2-Customer-Support-Email-Triage/screenshots/task-2-workflow.png)
 
-- `scenario-blueprint.json` — Exported Make.com scenario blueprint containing the automation workflow.
+**Note:** Task 2 creates Gmail drafts for human review and does not automatically send emails.
+
+## Repository Structure
+
+- `Task-1-Lead-Routing/` — Task 1 documentation, workflow blueprint, and screenshots
+- `Task-2-Customer-Support-Email-Triage/` — Task 2 documentation, workflow blueprint, and screenshots
 
 ---
 
