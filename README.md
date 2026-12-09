@@ -26,6 +26,12 @@ This project automates the process of receiving, qualifying, and managing busine
 
 Webhook → Gemini AI → Google Sheets → Slack
 
+### Workflow Screenshot
+
+![Datheon Task 1 - Gemini Lead Qualification Workflow](images/task-1-workflow.png)
+
+Watch the workflow demonstration: [LinkedIn – Task 1 Demo](https://lnkd.in/p/dbQQdWFR)
+
 ### Testing
 
 The workflow was tested using Hoppscotch by sending sample lead information through HTTP POST requests.
